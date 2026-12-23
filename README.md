@@ -1,0 +1,2 @@
+# Wet-Waste-crusher-and-organic-fertilizer-converter-for-Smart-Cities---On-site-Fertilizer-generation.
+This project proposes an automatic wet waste Crusher which is a cheap, easy to use solution for a wet waste system at households, so that the wastes can be sent directly for processing. Automatic waste crusher is designed to crush the wet waste.  Waste Level sensors in the dustbin are added for monitoring waste collection process.  
